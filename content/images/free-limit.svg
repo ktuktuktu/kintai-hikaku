@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" role="img" aria-labelledby="t d">
+<title id="t">無料プランで使える人数の上限</title><desc id="d">HRMOS勤怠30名、キンクラ20名、ジョブカン・スマレジ・フリーウェイ各10名</desc>
+<style>.t{font:14px system-ui,"Hiragino Sans","Noto Sans JP",sans-serif;fill:#1f2328}.h{font-weight:700;font-size:16px}
+.b{fill:#0b5fff}.n{fill:#656d76;font-size:12px}
+@media(prefers-color-scheme:dark){.t{fill:#e6edf3}.b{fill:#58a6ff}.n{fill:#9198a1}}</style>
+<text x="0" y="24" class="t h">無料プランで使える人数の上限</text>
+<text x="238" y="78" text-anchor="end" class="t">ジョブカン勤怠管理</text><rect x="250" y="62" width="120" height="24" rx="4" class="b"/><text x="378" y="79" class="t">10名</text><text x="238" y="118" text-anchor="end" class="t">スマレジ・タイムカード</text><rect x="250" y="102" width="120" height="24" rx="4" class="b"/><text x="378" y="119" class="t">10名</text><text x="238" y="158" text-anchor="end" class="t">フリーウェイタイムレコーダー</text><rect x="250" y="142" width="120" height="24" rx="4" class="b"/><text x="378" y="159" class="t">10名</text><text x="238" y="198" text-anchor="end" class="t">キンクラ</text><rect x="250" y="182" width="240" height="24" rx="4" class="b"/><text x="498" y="199" class="t">20名</text><text x="238" y="238" text-anchor="end" class="t">HRMOS勤怠</text><rect x="250" y="222" width="360" height="24" rx="4" class="b"/><text x="618" y="239" class="t">30名</text>
+<text x="0" y="282" class="t n">確認日: 2026年12月23日 / 金額は税抜の目安。最新は公式サイトで確認してください。</text>
+</svg>
