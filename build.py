@@ -62,6 +62,9 @@ def main():
     for f in OUT.glob("*.html"): f.unlink()
     if (CONTENT / "images").exists():
         shutil.copytree(CONTENT / "images", OUT / "images", dirs_exist_ok=True)
+    # content/static/ の中身(Search Consoleの確認用ファイルなど)をサイトのルートにそのままコピー
+    if (CONTENT / "static").exists():
+        shutil.copytree(CONTENT / "static", OUT, dirs_exist_ok=True)
     posts, failed = [], False
     for p in sorted(CONTENT.glob("*.md")):
         if p.name.startswith("_") or p.name == "plan.md": continue
